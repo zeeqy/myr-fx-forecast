@@ -5270,6 +5270,11 @@ date,series,value
 2026-12-11,brent_usd,84.37
 2026-12-14,brent_usd,84.28
 2026-12-15,brent_usd,83.33
+2026-12-16,brent_usd,85.39
+2026-12-17,brent_usd,92.59
+2026-12-18,brent_usd,90.39
+2026-12-21,brent_usd,92.01
+2026-12-22,brent_usd,93.05
 2006-01-01,fed_funds,4.09
 2006-01-02,fed_funds,4.09
 2006-01-03,fed_funds,4.34
@@ -12930,3 +12935,4 @@ date,series,value
 2026-12-19,fed_funds,4.14
 2026-12-20,fed_funds,4.14
 2026-12-21,fed_funds,4.14
+2026-12-22,fed_funds,4.14
